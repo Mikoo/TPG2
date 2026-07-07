@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "dni": "20111222",
+        "nombre": "Dra. Elena",
+        "especialidad": "Generalista"
+    },
+    {
+        "id": 2,
+        "dni": "22444555",
+        "nombre": "Dr. Martin",
+        "especialidad": "Traumatologia"
+    },
+    {
+        "id": 3,
+        "dni": "25666777",
+        "nombre": "Dra. Lucia",
+        "especialidad": "Endocrinologia"
+    },
+    {
+        "id": 4,
+        "dni": "28999000",
+        "nombre": "Dr. Fernando",
+        "especialidad": "Cardiologia"
+    },
+    {
+        "id": 5,
+        "dni": "30111333",
+        "nombre": "Dra. Sofia",
+        "especialidad": "Neumonologia"
+    }
+]

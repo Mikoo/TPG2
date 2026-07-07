@@ -1,0 +1,12 @@
+=== INTEGRANTES TPG2 - PROGRAMACIÓN PARA AUTOMATIZACIÓN I ===
+Carrera: Tecnicatura Universitaria en Gestión de Infraestructura Cloud y DevOps
+Grupo Nº 1
+
+- Ahumada German DNI: 29515066
+- Isasmendi Leonel DNI: 36345876
+- Luna Antonio Alejandro DNI:
+- Valdez Cristian DNI:
+- Isella Lucia DNI: 43760488
+
+
+Se incluyen archivos JSON con datos precargados para facilitar las pruebas de lectura y despliegue del sistema

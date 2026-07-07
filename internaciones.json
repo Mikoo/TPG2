@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "paciente_id": 1,
+        "medico_id": 1,
+        "cama": "1",
+        "fecha_ingreso": "01-07-2026"
+    },
+    {
+        "id": 2,
+        "paciente_id": 2,
+        "medico_id": 4,
+        "cama": "6",
+        "fecha_ingreso": "15-07-2026"
+    },
+    {
+        "id": 3,
+        "paciente_id": 3,
+        "medico_id": 3,
+        "cama": "3",
+        "fecha_ingreso": "03-07-2026"
+    },
+    {
+        "id": 4,
+        "paciente_id": 4,
+        "medico_id": 4,
+        "cama": "4",
+        "fecha_ingreso": "04-07-2026"
+    },
+    {
+        "id": 5,
+        "paciente_id": 5,
+        "medico_id": 5,
+        "cama": "5",
+        "fecha_ingreso": "05-07-2026"
+    }
+]

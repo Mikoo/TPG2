@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "dni": "30111222",
+        "nombre": "Carlos",
+        "apellido": "Perez",
+        "enfermedad": "Gripe"
+    },
+    {
+        "id": 2,
+        "dni": "32444555",
+        "nombre": "Ana",
+        "apellido": "Gomez",
+        "enfermedad": "Fractura"
+    },
+    {
+        "id": 3,
+        "dni": "35666777",
+        "nombre": "Luis",
+        "apellido": "Lopez",
+        "enfermedad": "Diabetes"
+    },
+    {
+        "id": 4,
+        "dni": "38999000",
+        "nombre": "Maria",
+        "apellido": "Diaz",
+        "enfermedad": "Hipertension"
+    },
+    {
+        "id": 5,
+        "dni": "40111222",
+        "nombre": "Jorge",
+        "apellido": "Ruiz",
+        "enfermedad": "Asma"
+    }
+]

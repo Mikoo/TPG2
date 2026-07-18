@@ -4,9 +4,10 @@ Grupo Nº 1
 
 - Ahumada German DNI: 29515066
 - Isasmendi Leonel DNI: 36345876
-- Luna Antonio Alejandro DNI:
-- Valdez Cristian DNI:
+- Luna Antonio Alejandro DNI: 43950877
+- Valdez Cristian DNI: 35027499
 - Isella Lucia DNI: 43760488
+- Chambique Carolina: 33199774
 
 
 Se incluyen archivos JSON con datos precargados para facilitar las pruebas de lectura y despliegue del sistema
